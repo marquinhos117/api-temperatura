@@ -1,0 +1,7 @@
+C:\Users\user\Documents\padroes-projeto\andamento\backend\conversor-temperatura\src\main\java\com\conversor\controller\ConversorController.java
+C:\Users\user\Documents\padroes-projeto\andamento\backend\conversor-temperatura\src\main\java\com\conversor\ConversorApplication.java
+C:\Users\user\Documents\padroes-projeto\andamento\backend\conversor-temperatura\src\main\java\com\conversor\domain\TemperatureOperator.java
+C:\Users\user\Documents\padroes-projeto\andamento\backend\conversor-temperatura\src\main\java\com\conversor\exception\CustomizedResponseEntityExceptionHandler.java
+C:\Users\user\Documents\padroes-projeto\andamento\backend\conversor-temperatura\src\main\java\com\conversor\exception\ExceptionResponse.java
+C:\Users\user\Documents\padroes-projeto\andamento\backend\conversor-temperatura\src\main\java\com\conversor\exception\UnsupportedTemperatureTargetException.java
+C:\Users\user\Documents\padroes-projeto\andamento\backend\conversor-temperatura\src\main\java\com\conversor\util\NumberConverter.java
